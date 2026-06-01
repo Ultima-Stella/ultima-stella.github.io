@@ -4,20 +4,145 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>UltimaStella</title>
+  <meta name="description" content="UltimaStella — mobile games studio.">
   <style>
-    body { margin: 0; min-height: 100vh; display: flex; align-items: center;
-           justify-content: center; font-family: system-ui, -apple-system, sans-serif;
-           background: #1a1a2e; color: #f0f0f6; }
-    .card { text-align: center; }
-    h1 { font-size: 2.6rem; margin: 0 0 .4rem; }
-    p { opacity: .7; margin: .25rem 0; }
+    :root {
+      --bg: #1a1a2e;
+      --fg: #f0f0f6;
+      --muted: #a0a0c0;
+      --card: #25253d;
+      --card-hover: #2e2e4a;
+      --accent: #c04cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 5rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    h1 { font-size: 2.8rem; margin: 0 0 .4rem; letter-spacing: -0.02em; }
+    header p { color: var(--muted); margin: .25rem 0; }
+    h2 {
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 0 0 1.25rem;
+      text-align: center;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .game {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding: 0.9rem 1rem;
+      background: var(--card);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--fg);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .game:hover { background: var(--card-hover); transform: translateY(-2px); }
+    .game img {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      flex: 0 0 auto;
+      background: #000;
+    }
+    .game .name { font-weight: 600; }
+    .game .platform { color: var(--muted); font-size: 0.85rem; }
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>UltimaStella</h1>
-    <p>Mobile games studio</p>
-    <p>MergeMaster — coming soon</p>
+  <div class="wrap">
+    <header>
+      <h1>UltimaStella</h1>
+      <p>Mobile games studio</p>
+    </header>
+
+    <section>
+      <h2>Our Games</h2>
+      <div class="games">
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.easyway">
+          <img src="https://play-lh.googleusercontent.com/Ig3a3gsR5w0OQG_vuZ4S8EjERk7Zaneh8xWdFsZd2kWJip48kBL9YMNKr-NtMzae3NHIcj19PPkpQX0ZPqQ0lg=s128" alt="RythaGo icon" loading="lazy">
+          <div>
+            <div class="name">RythaGo</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultmiastella.envanterim">
+          <img src="https://play-lh.googleusercontent.com/izhVFqPCLw8NHuJuRejxxtDVnoBYZ4lDTowZvrzPK43TbwLTKSq70xFhFWbtnS_sIDaKIPuD0QJWlC6haqig5Eg=s128" alt="Envanterim icon" loading="lazy">
+          <div>
+            <div class="name">Envanterim</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.muthis">
+          <img src="https://play-lh.googleusercontent.com/p10e1ebtMH5o8rF6t6r9X4NCiqE7FLymeboK5aVERc03SxZfdkJFEK9wLG4HI4ngABCdohtgxQIEuX8FW6tTfeM=s128" alt="Muthis icon" loading="lazy">
+          <div>
+            <div class="name">Müthiş</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.mergemaster">
+          <img src="https://play-lh.googleusercontent.com/b_iMiYsT9sVKlj0Hmlma2nq0EmqfTKiqiJtojpowfi2RhiwYyvfGOJ3V5ilD80jNEPe43gkMBas9IuRsqLM=s128" alt="MergeMaster icon" loading="lazy">
+          <div>
+            <div class="name">MergeMaster</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.synapse">
+          <img src="https://play-lh.googleusercontent.com/xD25Juodflc_lqSUPJ9MMU_A4T1bAFt_sICk4QJN88Ik5V_ITutPPcMrj6AEW4JG4ogFZqqOCew0Vkvo0YRZjg=s128" alt="Synapse icon" loading="lazy">
+          <div>
+            <div class="name">Synapse</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.vectora">
+          <img src="https://play-lh.googleusercontent.com/hUUSdw_UMojv03vSJZeUTeaHqYkFCsZIji1FSF8ue5AogRxuzuTyz_fbDGD0gEPlCZyAcvJxDYG82-C6S7iWqA=s128" alt="Vectora icon" loading="lazy">
+          <div>
+            <div class="name">Vectora</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+        <a class="game" href="https://play.google.com/store/apps/details?id=com.ultimastella.cornershop">
+          <img src="https://play-lh.googleusercontent.com/gAOiiihVNOXtacOvduNehReo3yALq_BZX_rETvBA26Uj1iuoK3O2NumI_20q--Eb2gkqb4WrUqugsKXiPWCl=s128" alt="Corner Shop icon" loading="lazy">
+          <div>
+            <div class="name">Corner Shop</div>
+            <div class="platform">Google Play</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://play.google.com/store/apps/developer?id=Ultima+Stella">All games on Google Play →</a>
+    </footer>
   </div>
 </body>
 </html>
